@@ -56,4 +56,4 @@ LumenLink is a new implementation inspired by the earlier Stellar Community Fund
 
 ## License
 
-This project is intended to be open source. A license will be added as the project is prepared for public contributions.
+This project is intended to be open source. LumenLink is released under the [MIT License](LICENSE). Contributions are welcome under the same terms.
